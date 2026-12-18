@@ -9,6 +9,7 @@ type: page
 - Poster at the King Center Global Development Symposium in April
 - Talk at Stanford Sustainability Data Science (SuDS) Conference in April
 - Talk at Ecology and Evolution of Infectious Disease (EEID) in June
+- New preprint on [tropical cyclones and global dengue burden](https://www.medrxiv.org/content/10.64898/2026.12.14.26370471v1) posted to *medRxiv* in December
 
 ## 2025
 - New paper published in *Environmental Science & Technology* on wildfire smoke PM2.5 chemical species
