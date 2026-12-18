@@ -4,12 +4,18 @@ date: 2024-01-01
 type: page
 ---
 
+## 2027
+- Upcoming poster at the 13th Annual Global and Planetary Health Research Convening (Stanford University)
+
 ## 2026
+- **New preprint out!** [Nonlinear effects of tropical cyclones on global dengue burden](/works-in-progress/tc-dengue/) is now on [*medRxiv*](https://www.medrxiv.org/content/10.64898/2026.12.14.26370471v1)
 - Talk at Bay Area Ecology and Evolution of Infectious Disease (BAEEID) in March
 - Poster at the King Center Global Development Symposium in April
 - Talk at Stanford Sustainability Data Science (SuDS) Conference in April
 - Talk at Ecology and Evolution of Infectious Disease (EEID) in June
-- New preprint on [tropical cyclones and global dengue burden](https://www.medrxiv.org/content/10.64898/2026.12.14.26370471v1) posted to *medRxiv* in December
+- Talk at the Doerr School of Sustainability Research Review (Stanford University)
+- Talk at the Center for Emerging and Neglected Diseases (UC Berkeley)
+- Poster at AGU in December
 
 ## 2025
 - New paper published in *Environmental Science & Technology* on wildfire smoke PM2.5 chemical species

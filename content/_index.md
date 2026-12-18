@@ -42,7 +42,7 @@ sections:
         <div class="nav-links">
           <a href="/news/">news & updates →</a>
           <a href="/publications/">publications →</a>
-          <a href="/working-papers/">working papers →</a>
+          <a href="/works-in-progress/">works in progress →</a>
           <a href="/media/">media coverage →</a>
         </div>
 

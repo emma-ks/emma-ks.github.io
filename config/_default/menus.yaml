@@ -16,8 +16,8 @@ main:
   - name: publications
     url: "/publications/"
     weight: 40
-  - name: working papers
-    url: "/working-papers/"
+  - name: works in progress
+    url: "/works-in-progress/"
     weight: 50
   - name: media coverage
     url: "/media/"
